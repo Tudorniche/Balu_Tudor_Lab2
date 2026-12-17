@@ -19,6 +19,8 @@ namespace Balu_Tudor_Lab2.Models
         
         public int? AuthorsID { get; set;}
         public Authors? Author { get; set;}
+        
+        public ICollection<BookCategory> BookCategories { get; set; }
 
 
     }

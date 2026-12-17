@@ -10,6 +10,7 @@ namespace Balu_Tudor_Lab2.Models
         [ScaffoldColumn(false)]
 
         public ICollection<Book>? Books { get; set; }
-
+        public string LastName { get; internal set; }
+        public string FirstName { get; internal set; }
     }
 }
